@@ -28,16 +28,7 @@
     { "player": "kacziom01", "percent": 100, "video": "https://medal.tv/games/geometry-dash/clips/o7LuqxtLnvdY3GMwH?invite=cr-MSxCUkIsNzIxMzY4MjE4" }
     ]
   },
-  {
-    "name": "Denouement",
-    "creator": "Synactive GD",
-    "verifier": "kacziom01",
-    "levelId": "60619762",
-    "video": "https://www.youtube.com/watch?v=ziHvsAriE3s",
-    "requirement": 60,
-    "records": [{ "player": "kacziom01", "percent": 100, "video": "" }]
-  },
-  {
+   {
     "name": "Poltergeist",
     "creator": "Andromeda GMD",
     "verifier": "kacziom01",
@@ -46,6 +37,15 @@
     "requirement": 60,
     "records": [{ "player": "kacziom01", "percent": 100, "video": "https://medal.tv/games/geometry-dash/clips/nCQqPlERaVncGE_7h?invite=cr-MSxESm0sNzIxMzY4MjE4" }
     ]
+  },
+   {
+    "name": "Denouement",
+    "creator": "Synactive GD",
+    "verifier": "kacziom01",
+    "levelId": "60619762",
+    "video": "https://www.youtube.com/watch?v=ziHvsAriE3s",
+    "requirement": 60,
+    "records": [{ "player": "kacziom01", "percent": 100, "video": "" }]
   },
   {
     "name": "Forest temple",
@@ -273,7 +273,7 @@
     "records": []
   },
   {
-    "name": "Level 30",
+    "name": "Level 29",
     "creator": "Twórca",
     "verifier": "Weryfikator",
     "levelId": "00000000",
