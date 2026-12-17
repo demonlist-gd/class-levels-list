@@ -136,3 +136,22 @@ function renderLeaderboard() {
 }
 
 init();
+// ===== DARK MODE =====
+(function () {
+  const btn = document.getElementById("theme-toggle");
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  const startDark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+  function apply(dark) {
+    document.documentElement.classList.toggle("dark", dark);
+    if (btn) btn.textContent = dark ? "☀️" : "🌙";
+  }
+  apply(startDark);
+
+  if (btn) btn.addEventListener("click", () => {
+    const dark = !document.documentElement.classList.contains("dark");
+    apply(dark);
+    try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
+  });
+})();
