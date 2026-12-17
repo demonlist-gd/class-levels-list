@@ -153,3 +153,28 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px
   .level { flex-direction: column; }
   .level .thumb { flex-basis: auto; width: 100%; }
 }
+/* ===== DARK MODE ===== */
+html.dark {
+  --bg: #12151b;
+  --card: #1c2029;
+  --text: #e4e8ef;
+  --muted: #8f98a8;
+  --accent: #4fb3f0;
+  --border: #2c323e;
+  --topbar: #0b0d11;
+}
+#search {
+  background: var(--card);
+  color: var(--text);
+}
+#theme-toggle {
+  background: transparent;
+  border: 1px solid #3a4150;
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin-left: 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+#theme-toggle:hover { background: rgba(255, 255, 255, 0.1); }
