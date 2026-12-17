@@ -67,17 +67,7 @@
     "records": [{ "player": "kacziom01", "percent": 100, "video": "" }
     ]
   },
-  {
-    "name": "Pan Tadeusz",
-    "creator": "owlyy",
-    "verifier": "speaker2k17",
-    "levelId": "113422319",
-    "video": "https://medal.tv/pl/games/geometry-dash/clips/nXNsqkJ19LAPLOReU?invite=cr-MSxpckYsNzAxNDQwNTUw1",
-    "requirement": 60,
-    "records": [{ "player": "speaker2k17", "percent": 100, "video": "https://medal.tv/pl/games/geometry-dash/clips/nXNsqkJ19LAPLOReU?invite=cr-MSxpckYsNzAxNDQwNTUw" },{ "player": "kacziom01", "percent": 100, "video": "https://medal.tv/games/screen-capture/clips/o8lxvc47m4ibBwEGf?invite=cr-MSxHNkMsNzIxMzY4MjE4" }
-]
-  },
-  {
+   {
     "name": "Astronaut 13",
     "creator": "Minesap",
     "verifier": "speaker2k17",
@@ -86,30 +76,12 @@
     "requirement": 60,
     "records": [{ "player": "speaker2k17", "percent": 100, "video": "" }]
   },
-  {
+   {
     "name": "Fairydust",
     "creator": "mkComic",
     "verifier": "speaker2k17",
     "levelId": "5310094",
     "video": "https://www.youtube.com/watch?v=UZ2b1dih2_U&list=RDUZ2b1dih2_U&start_radio=1",
-    "requirement": 60,
-    "records": [{ "player": "speaker2k17", "percent": 100, "video": "" }]
-  },
-  {
-    "name": "Cataclysmic drive",
-    "creator": "TheRealArtee",
-    "verifier": "speaker2k17",
-    "levelId": "7573669",
-    "video": "https://www.youtube.com/watch?v=_284rhFws7U",
-    "requirement": 60,
-    "records": [{ "player": "speaker2k17", "percent": 100, "video": "" }]
-  },
-  {
-    "name": "Forsaken neon",
-    "creator": "Zobros",
-    "verifier": "speaker2k17",
-    "levelId": "6300721",
-    "video": "https://www.youtube.com/watch?v=ARjiOD0udsY&list=RDARjiOD0udsY&start_radio=1",
     "requirement": 60,
     "records": [{ "player": "speaker2k17", "percent": 100, "video": "" }]
   },
@@ -125,8 +97,25 @@
       { "player": "speaker2k17", "percent": 100, "video": "" },
       { "player": "sskLia", "percent": 100, "video": "https://medal.tv/games/geometry-dash/clips/nMNw5Ht2M7nlIo_Sl?invite=cr-MSxZbFcsODY5MzM0NzE2" }
     ]
-  },
   {
+    "name": "Forsaken neon",
+    "creator": "Zobros",
+    "verifier": "speaker2k17",
+    "levelId": "6300721",
+    "video": "https://www.youtube.com/watch?v=ARjiOD0udsY&list=RDARjiOD0udsY&start_radio=1",
+    "requirement": 60,
+    "records": [{ "player": "speaker2k17", "percent": 100, "video": "" }]
+  },
+ {
+    "name": "Cataclysmic drive",
+    "creator": "TheRealArtee",
+    "verifier": "speaker2k17",
+    "levelId": "7573669",
+    "video": "https://www.youtube.com/watch?v=_284rhFws7U",
+    "requirement": 60,
+    "records": [{ "player": "speaker2k17", "percent": 100, "video": "" }}
+  },
+    {
     "name": "Troll Madness",
     "creator": "zyphur",
     "verifier": "kacziom01",
@@ -136,6 +125,16 @@
     "records": [{ "player": "kacziom01", "percent": 100, "video": "" },
       { "player": "sskLia", "percent": 100, "video": "" }
     ]
+  },
+  {
+    "name": "Pan Tadeusz",
+    "creator": "owlyy",
+    "verifier": "speaker2k17",
+    "levelId": "113422319",
+    "video": "https://medal.tv/pl/games/geometry-dash/clips/nXNsqkJ19LAPLOReU?invite=cr-MSxpckYsNzAxNDQwNTUw1",
+    "requirement": 60,
+    "records": [{ "player": "speaker2k17", "percent": 100, "video": "https://medal.tv/pl/games/geometry-dash/clips/nXNsqkJ19LAPLOReU?invite=cr-MSxpckYsNzAxNDQwNTUw" },{ "player": "kacziom01", "percent": 100, "video": "https://medal.tv/games/screen-capture/clips/o8lxvc47m4ibBwEGf?invite=cr-MSxHNkMsNzIxMzY4MjE4" }
+]
   },
   {
     "name": "Megalovania",
@@ -183,7 +182,7 @@
     "records": [{ "player": "kacziom01", "percent": 100, "video": "" },
     { "player": "sebtuku", "percent": 100, "video": "" }]
   },
-  {
+    {
     "name": "Level 20",
     "creator": "Twórca",
     "verifier": "Weryfikator",
